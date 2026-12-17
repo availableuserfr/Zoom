@@ -1,10 +1,11 @@
-"geode": "6.0.0",
-"gd": {
-	"win": "2.2091",
-	"android": "2.2091",
-	"mac": "2.2091",
-	"ios": "2.2091"
-},
+{
+	"geode": "6.0.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091",
+		"mac": "2.2091",
+		"ios": "2.2091"
+	},
 	"id": "bobby_shmurner.zoom",
 	"name": "Zoooom!",
 	"version": "1.4.0",
@@ -72,3 +73,4 @@
 			"platforms": ["win", "mac"]
 		}
 	}
+}
